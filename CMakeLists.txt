@@ -39,3 +39,7 @@ target_link_libraries(HackerRmDemo PRIVATE
 	ArgumentParserLib
 )
 
+add_executable(watcher
+	Demo/Process/Watcher/main.cpp
+)
+
